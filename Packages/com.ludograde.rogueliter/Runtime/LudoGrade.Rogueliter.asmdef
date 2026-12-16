@@ -1,0 +1,14 @@
+{
+    "name": "LudoGrade.Rogueliter",
+    "rootNamespace": "LudoGrade.Rogueliter",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

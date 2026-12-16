@@ -1,0 +1,21 @@
+{
+  "name": "rogueliter",
+  "version": "0.1.0",
+  "description": "Turns a simple game into a score-attack roguelite design with a scoring pipeline, climbing targets, boss rules, a shop and modifiers, named from the source game, plus Unity scaffolding. Part of LudoGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/Rogueliter",
+  "repository": "https://github.com/AntreasKouloumis/Rogueliter",
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "roguelite",
+    "roguelike",
+    "scoring",
+    "procedural",
+    "balancing",
+    "ludograde"
+  ]
+}
