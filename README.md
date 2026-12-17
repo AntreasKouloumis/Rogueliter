@@ -41,7 +41,7 @@ Ask your agent to make the roguelite version of a game ("roguelite Minesweeper")
 
 ## Status
 
-In development. Skill, references and package are in place; roguelite Minesweeper, built from the tool's output, comes next.
+In development. Skill, references and package are in place; the Plain Minesweeper sample is in place; roguelite Minesweeper, built from the tool's output, comes next.
 
 ## License
 

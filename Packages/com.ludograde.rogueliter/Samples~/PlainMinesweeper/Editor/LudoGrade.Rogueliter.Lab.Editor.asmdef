@@ -1,0 +1,18 @@
+{
+    "name": "LudoGrade.Rogueliter.Lab.Editor",
+    "rootNamespace": "LudoGrade.Rogueliter.Lab.Editor",
+    "references": [
+        "LudoGrade.Rogueliter.Lab"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

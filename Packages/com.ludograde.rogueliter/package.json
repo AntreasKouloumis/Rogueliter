@@ -17,5 +17,12 @@
     "name": "Antreas Kouloumis",
     "url": "https://www.antreaskouloumis.com"
   },
-  "documentationUrl": "https://github.com/AntreasKouloumis/Rogueliter"
+  "documentationUrl": "https://github.com/AntreasKouloumis/Rogueliter",
+  "samples": [
+    {
+      "displayName": "Plain Minesweeper",
+      "description": "Classic Minesweeper with no score or runs, the basic game Rogueliter turns into a roguelite. Every reveal, flag, win and loss is an event a run layer can hook into.",
+      "path": "Samples~/PlainMinesweeper"
+    }
+  ]
 }
