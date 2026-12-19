@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="Rogueliter"></p>
+
 # Rogueliter
 
 Turns a simple game into a roguelite with multipliers, modifiers and boss rules.
